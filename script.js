@@ -44,8 +44,8 @@ const JOURNEY_DATA = [
         id: 6,
         theme: 'selfie',
         photos: [
-            { id: 'p1', src: 'images/mom4.jpg', caption: '' },
-            { id: 'p2', src: 'images/mom13.jpg', caption: '' },
+            { id: 'p1', src: 'images/mom4.jpg', caption: 'Amma, Daddy and me' },
+            { id: 'p2', src: 'images/mom16.jpg', caption: 'Mommy and Daddy' },
             { id: 'p3', src: 'images/mom7.jpg', caption: 'Aloo and Amma 🥔' },
             { id: 'p4', src: 'images/mom15.jpg', caption: '' },
             // { id: 'p5', src: 'images/Selfie_Hill.jpg', caption: 'Selfie at Hill also' },
